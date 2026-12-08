@@ -5,8 +5,10 @@ class LoginPage{
     password:Locator;
     loginbutton:Locator
     assertion:Locator
+    filter :Locator
     constructor(page:Page){
         this.page=page
+        this.filter =page.locator(".product_sort_containergit ")
         this.username=page.locator("#user-name")
         this.password=page.locator("#password")
         this.loginbutton = page.locator("#login-button")
