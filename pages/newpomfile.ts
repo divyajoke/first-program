@@ -8,7 +8,8 @@ class LoginPage{
     constructor(page:Page){
         this.page=page
         this.assertion =page.locator("//div[text()='Swag Labs']")
-        this.username=page.locator("#user-name")
+        this.username = page.locator("//input[@class='input_error form_input error']")
+        //this.username=page.locator("#user-name")
         this.password=page.locator("#password")
         this.loginbutton = page.locator("#login-button")
     }
